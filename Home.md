@@ -5,7 +5,7 @@ Idag är mitt liebes "frau mutters" gebürtsdag 18 February ©1934. She study Ag
 Chinese friends work on magnetic linse I guess will fined by more presize qPi calculations and hope my d'bARgenetic remembærungs will help not only Electron Microscope, but to blind peoples too, I can't say for now her name, but after contact hope more advansed specialists will bring job to the end and many people with dificulties of see will resive good possibilities, like inplants in head, like Schwedische Medicer inplanterar HörrellseARparraten inutti i huvud av pacienter! 
 
 
-simplified  way to write qPi or in Cyrillica u₽ი = iR. from Georgien ირი .Ru : To count PiRadians see visualisation at 3.142857142857143 or Quantic Pi d'hARmoniclick, wich devide harmony Obertones like 220, 330, 440, 550, 660, 770 etc & mm and always result are integer or heltal in Schwedisch, on example of 440:   440 / 3.142857142857143 = 140
+simplified  way to write qPi or in Cyrillica u₽ი = iR. from Georgien ირი .Ru : To count PiRadians see visualisation at [3.142857142857143 or Quantic Pi d'hARmoniclick](https://barionleg.github.io/3.142857142857143/), wich devide harmony Obertones like 220, 330, 440, 550, 660, 770 etc & mm and always result are integer or heltal in Schwedisch, on example of 440:   440 / [3.142857142857143](https://barionleg.github.io/3.142857142857143/) = 140
 
 ___
 ___
