@@ -1,5 +1,9 @@
 [Welcome to the Ray-tracing-in-magnetic-lens wiki!](https://github.com/barionleg/Ray-tracing-in-magnetic-lens/wiki/Home/)
 
+დღეს დედას მერი ო. 92ე დაბ.დღეა, თუმცა შარშან დაგვტოვა ამ პლანეტაზე და თავად მამაჩემის ადრეგაკვალულ გზას გაუდგა. მე მჯერავს, რომ მათი გენ.გზა კიდევ დიდხანს მოუტანს ცოდნასა და სიხარულს კაცობრიობასა და ქალობრიობას მთელს დუნიაზე.
+
+©იკაკო ბადაd3IДზИჼ (h²o generatingeot & geoSPatial toph²ographic ARTComPORd)
+
 Idag är mitt liebes "frau mutters" gebürtsdag 18 February ©1934. She study Agrar University & Foreign Languages Institute, Nurse Courses for 2 years too and finally when she lived so called ГОКС Soviet Organisation To Meet A Foreign Guests, she was untill the end at Composers Union of GSSR. One year ago Meri O. lived us and I belive she are on the way to other planets to bring wise & knowledge && happyness over there! Peace mamma!
 
 Chinese friends work on magnetic linse I guess will fined by more presize qPi calculations and hope my d'bARgenetic remembærungs will help not only Electron Microscope, but to blind peoples too, I can't say for now her name, but after contact hope more advansed specialists will bring job to the end and many people with dificulties of see will resive good possibilities, like inplants in head, like Schwedische Medicer inplanterar HörrellseARparraten inutti i huvud av pacienter! 
