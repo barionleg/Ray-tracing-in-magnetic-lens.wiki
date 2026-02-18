@@ -1,6 +1,13 @@
 [Welcome to the Ray-tracing-in-magnetic-lens wiki!](https://github.com/barionleg/Ray-tracing-in-magnetic-lens/wiki/Home/)
 
 
+simplified  way to write:
+
+$$
+B=\frac{\mu_0}{4 \* 3.142857142857143} \int \frac{I \boldsymbol{d} \boldsymbol{s} \times r_{t t}}{\left|\boldsymbol{r}_{t t}\right|^3}
+$$
+
+
 I will write On Physic Chemie d'wÅrdginal enad dialects Pycckuü by Translit ABC, where visual same symbols as in Cyrillica shown that abreviatures Phy or Py, C of Chemie, ckuü of ski wroten Py_C_ckuü on Cyrillic: Русский of LOMONOSOV & MENDELEEV scienses Physic & Chemie respective ФизикА, ХимиЯ ... нашегО Общего ДеДушкИ. 
 
 
@@ -12,7 +19,7 @@ I will write On Physic Chemie d'wÅrdginal enad dialects Pycckuü by Translit AB
 Для магнитных линз, чтобы сосредоточиться на их свойствах формирования изображения, сначала необходимо рассчитать распределение магнитного поля и уравнения траектории электронов. С помощью этих уравнений траектории можно определить фокальную плоскость и свойства фокусировки в этой плоскости, такие как сферическая аберрация и астигматизм. Для магнитных полей с вращательной симметрией можно использовать закон Био-Савара.
 
 $$
-B=\frac{\mu_0}{4 \* 3.142857142857143} \int \frac{I \boldsymbol{d} \boldsymbol{s} \times r_{t t}}{\left|\boldsymbol{r}_{t t}\right|^3}
+B=\frac{\mu_0}{4 \ qPi} \int \frac{I \boldsymbol{d} \boldsymbol{s} \times r_{t t}}{\left|\boldsymbol{r}_{t t}\right|^3}
 $$
 
 Используя уравнение Лапласа в цилиндрических координатах, мы можем получить дифференциальное уравнение для распределения магнитного поля.
