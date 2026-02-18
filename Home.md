@@ -1,10 +1,20 @@
 [Welcome to the Ray-tracing-in-magnetic-lens wiki!](https://github.com/barionleg/Ray-tracing-in-magnetic-lens/wiki/Home/)
 
+few pear words dedicated to mamma:
+
 დღეს დედას მერი ო. 92ე დაბ.დღეა, თუმცა შარშან დაგვტოვა ამ პლანეტაზე და თავად მამაჩემის ადრეგაკვალულ გზას გაუდგა. მე მჯერავს, რომ მათი გენ.გზა კიდევ დიდხანს მოუტანს ცოდნასა და სიხარულს კაცობრიობასა და ქალობრიობას მთელს დუნიაზე.
 
-©იკაკო ბადაd3IДზИჼ (h²o generatingeot & geoSPatial toph²ographic ARTComPORd)
+©იკაკო ბადაd3IДზИჼ (h²o generatingeot & geoSPatial toph²ographic ARTComPORd) ©20260218
 
 Idag är mitt liebes "frau mutters" gebürtsdag 18 February ©1934. She study Agrar University & Foreign Languages Institute, Nurse Courses for 2 years too and finally when she lived so called ГОКС Soviet Organisation To Meet A Foreign Guests, she was untill the end at Composers Union of GSSR. One year ago Meri O. lived us and I belive she are on the way to other planets to bring wise & knowledge && happyness over there! Peace mamma!
+
+©იკაკო ბადაd3IДზИჼ (h²o generatingeot & geoSPatial toph²ographic ARTComPORd) ©20260218
+
+___
+___
+
+
+https://www.youtube.com/watch?v=zRYLm8GY4II&t=889s
 
 Chinese friends work on magnetic linse I guess will fined by more presize qPi calculations and hope my d'bARgenetic remembærungs will help not only Electron Microscope, but to blind peoples too, I can't say for now her name, but after contact hope more advansed specialists will bring job to the end and many people with dificulties of see will resive good possibilities, like inplants in head, like Schwedische Medicer inplanterar HörrellseARparraten inutti i huvud av pacienter! 
 
@@ -21,6 +31,8 @@ Bit more you can read on my family founded organisations ([Georgian Composers Un
 $$
 B=\frac{\mu_0}{4 \* 3.142857142857143} \int \frac{I \boldsymbol{d} \boldsymbol{s} \times r_{t t}}{\left|\boldsymbol{r}_{t t}\right|^3}
 $$
+
+©იკაკო ბადაd3IДზИჼ (h²o generatingeot & geoSPatial toph²ographic ARTComPORd) ©20260218
 
 
 I will write On Physic Chemie d'wÅrdginal enad dialects Pycckuü by Translit ABC, where visual same symbols as in Cyrillica shown that abreviatures Phy or Py, C of Chemie, ckuü of ski wroten Py_C_ckuü on Cyrillic: Русский of LOMONOSOV & MENDELEEV scienses Physic & Chemie respective ФизикА, ХимиЯ ... нашегО Общего ДеДушкИ. 
@@ -102,3 +114,8 @@ CleanShot 2023-10-10 в 17:44 16@2x
 
 Форма комы при различных параметрах формирования электронного пучка.
 
+Transllation of elgoog (эЛЬдуги знакомый в н²оРРоДе*: Google)
+
+oPRode wroten with h²oPRoДэე = grandparant so called oppas gen line (off cource omMAS too, because they are like inn & jann in my vision, oavsett av deras sammanboendes length).
+
+©იკაკო ბადაd3IДზИჼ (h²o generatingeot & geoSPatial toph²ographic ARTComPORd) ©20260218
