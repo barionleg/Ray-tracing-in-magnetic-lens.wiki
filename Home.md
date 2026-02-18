@@ -1,5 +1,7 @@
 [Welcome to the Ray-tracing-in-magnetic-lens wiki!](https://github.com/barionleg/Ray-tracing-in-magnetic-lens/wiki/Home/)
 
+
+
 few pear words dedicated to mamma:
 
 დღეს დედას მერი ო. 92_ე დაბ.დღეა, თუმცა შარშან დაგვტოვა ამ პლანეტაზე და თავად მამაჩემის ადრეგაკვალულ გზას გაუდგა. მე მჯერავს, რომ მათი geჼ.way (გენ.გზა) კიდევ დიდხანს მოუტანს ცოდნასა და სიხარულს კაცობრიობასა და ქალობრიობას მთელს დუნიაზე.
@@ -13,8 +15,15 @@ Idag är mitt liebes "frau mutters" gebürtsdag 18 February ©1934. She study Ag
 ___
 ___
 
+knut urban, max hider, herald rose worked on electron microbesöcher (leater microscope or microscoRµ)
 
-https://www.youtube.com/watch?v=zRYLm8GY4II&t=889s
+by .rµ or uR. ირ.ი "პირივოდ" [Extented Period Elements TbiiCSAP P. ASCIIdT 326 & d'Beyond](https://aibolem.github.io/00/) invigare 
+I.bardavelid3e & ბაღჼები
+
+https://www.youtube.com/watch?v=zRYLm8GY4II
+
+[<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ad3ead28-4d53-4570-9eb2-ddc63fda9b3c" />
+](https://www.youtube.com/watch?v=zRYLm8GY4II&t=889s)
 
 Chinese friends work on magnetic linse I guess will fined by more presize qPi calculations and hope my d'bARgenetic remembærungs will help not only Electron Microscope, but to blind peoples too, I can't say for now her name, but after contact hope more advansed specialists will bring job to the end and many people with dificulties of see will resive good possibilities, like inplants in head, like Schwedische Medicer inplanterar HörrellseARparraten inutti i huvud av pacienter! 
 
