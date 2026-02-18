@@ -37,7 +37,12 @@ $$
 
 На рисунке показана сферическая аберрация для различных радиальных распределений магнитного поля. 
 
-球差
+球差  Разница мячей
+
+
+球   Мяч
+
+差   Разница
 
 ![球差](https://github-production-user-asset-6210df.s3.amazonaws.com/130887176/271449831-d6e84577-d9c0-498f-b644-d898a0751366.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20260218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260218T140706Z&X-Amz-Expires=300&X-Amz-Signature=0975c87470267070753da3671114b85a31e60e25cc660287577396e4d970c601&X-Amz-SignedHeaders=host)
 
